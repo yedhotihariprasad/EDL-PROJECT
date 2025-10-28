@@ -1,0 +1,5 @@
+{
+  "name": "Image Similarity Analyzer",
+  "description": "An application to upload two images and analyze their similarity locally in the browser, visualizing the results with a score and a difference map.",
+  "requestFramePermissions": []
+}
